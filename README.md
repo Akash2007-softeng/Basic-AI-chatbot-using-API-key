@@ -20,7 +20,7 @@ A simple text chatbot built in Google Colab using Python and Google's Gemini API
 3. Click **Runtime > Run all**.
 4. Paste your API key when asked, then start chatting. Type `quit` to stop.
 ## Output
-![Chatbot output](output.png)
+![Chatbot output](output1.png)(output2.png)
 
 ## Future Improvements
 - Add error handling for invalid keys and network problems

@@ -2,11 +2,13 @@ import json
 import os
 from dotenv import load_dotenv
 from google import genai
+from prompts import personas
 
 load_dotenv()
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 MODEL = "gemini-3.5-flash-lite"
-FILE = "chat_history.json"
+persona="tutor"
+FILE = f"chat_history_{persona}.json"
 
 
 def load_history():
@@ -23,7 +25,7 @@ def save_history(saved):
 
 saved = load_history()
 history = [{"role": m["role"], "parts": [{"text": m["text"]}]} for m in saved]
-chat = client.chats.create(model=MODEL, history=history)
+chat = client.chats.create(model=MODEL, history=history,config={"system_instruction":personas[persona]},)
 
 
 def get_reply(message):

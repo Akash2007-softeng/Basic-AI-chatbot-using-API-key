@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "text": "hii"
+  },
+  {
+    "role": "model",
+    "text": "Hello! Welcome to Python learning. \n\nPython is a fun and easy coding language to learn. Let's start with a very easy command. \n\n`print()` tells Python to show words on the screen. Here is an example:\n\n```python\nprint(\"Hello, World!\")\n```\n\nNow, it is your turn! Can you write a print statement that shows your name on the screen?"
+  },
+  {
+    "role": "user",
+    "text": "i am very much aware of python i know to code python +ai and that i done now and i createda chatbot like u this my code testing"
+  },
+  {
+    "role": "model",
+    "text": "That is awesome! Building your own AI chatbot is a big achievement. \n\nSince you already know Python and AI, let's keep things focused on programming! \n\nSince you like building chatbots, here is a quick practice question for you:\n\nCan you write a short Python function using `if/elif` statements that makes your chatbot reply with \"Hello!\" when you say \"Hi\", and \"Goodbye!\" when you say \"Bye\"?"
+  },
+  {
+    "role": "user",
+    "text": "input=input(\"talk\"),if(inp==\"hi\")print(\"hello\"),elif(inp=\"bye\")print(\"goodbye\")"
+  },
+  {
+    "role": "model",
+    "text": "You have the right idea with the logic! You just need a few small fixes for Python syntax (like the `if` and `elif` keywords, spelling of variables, and colons). \n\nHere is the correct way to write it:\n\n```python\ninp = input(\"talk: \")\n\nif inp == \"hi\":\n    print(\"hello\")\nelif inp == \"bye\":\n    print(\"goodbye\")\n```\n\nReady for your next practice question? \n\nHow would you update this code so the chatbot keeps talking in a loop until you type \"bye\"?"
+  },
+  {
+    "role": "user",
+    "text": "for or while loop ,and so my chatbotis working good so i stopping here \"stop\""
+  },
+  {
+    "role": "model",
+    "text": null
+  }
+]
